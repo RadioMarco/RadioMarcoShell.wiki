@@ -1,0 +1,1 @@
+The Radio Marco Shell is a small project, to make my own shell. It's pretty limited and it's made as easy as possible.
